@@ -1,7 +1,7 @@
 # DataImpact: Observatorio de establecimientos de salud en Chile
 
 Proyecto para la Solemne 3 de Taller de Programación II, Universidad San Sebastián.
-**Estudiante:** Joaquín Ferran.
+**Estudiantes:** Joaquín Ferran.
 
 ## Pregunta ciudadana
 
