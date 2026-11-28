@@ -47,7 +47,7 @@ def limpiar_datos(datos_json):
         raise ValueError("El DataFrame de entrada está vacío.")
 
     campos = {
-        "codigo": ("EstablecimientoCodigoVigente", "Codigo Vigente", "codigo_establecimiento"),
+        "codigo": ("EstablecimientoCodigoVigente", "EstablecimientoCodigo", "Codigo Vigente", "codigo_establecimiento"),
         "nombre": ("EstablecimientoGlosa", "Nombre Oficial", "nombre_establecimiento"),
         "region": ("RegionGlosa", "Nombre Región", "region"),
         "comuna": ("ComunaGlosa", "Nombre Comuna", "comuna"),
